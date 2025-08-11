@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bingo Scoreboard</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <div class="logo-title">
+        <img src="images/logos/bingo_scripts.png" alt="Scoreboard Logo" class="logo" />
+        <h1 id="server_name"></h1>
+      </div>
+      <div class="stats">
+        <div id="robbery-button" class="stat-box clickable">
+          Robbery<br><span>Status</span>
+        </div>
+        <div class="stat-box">Players<br><span id="players">0/0</span></div>      
+        <div class="stat-box">Server Uptime<br><span id="uptime">0h 00m</span></div>
+        <div class="stat-box">Session Time<br><span id="playtime">0m</span></div>
+      </div>      
+    </header>
+
+    <div class="divider"></div>
+
+    <div class="services-section">
+      <div class="services-title" id="services-title">Whitelisted Services</div>
+      <section class="services">
+      </section>
+    </div>
+
+    <div class="footer-hint-wrapper">
+      <div class="divider"></div>
+      <div class="footer-hint">
+        Press <span class="keycap">ESC</span> to close & <span class="keycap">HOME</span> to open
+      </div>
+    </div>
+
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
